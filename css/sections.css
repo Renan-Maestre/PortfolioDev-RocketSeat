@@ -1,0 +1,267 @@
+/* Estilos gerais */
+#intro {
+  background-image: url(/assets/img/Background_Intro.png);
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--gray-100);
+}
+
+/* O div dentro do intro */
+#intro > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Texto code */
+#intro code {
+  margin-top: 56px;
+  font: var(--subtitle);
+}
+
+/* Nome destacado */
+#intro .destaque {
+  color: var(--red);
+}
+
+/* Título */
+#intro h1 {
+  margin-top: 8px;
+  font: var(--title-lg);
+  margin-bottom: 20px;
+}
+
+/* Parágrafo */
+#intro p {
+  font-family: "Maven Pro", sans-serif;
+  color: var(--gray-300);
+  margin-bottom: 80px;
+}
+
+/* Estilo das stacks */
+.stacks ul {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  list-style: none;
+}
+
+.stacks li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--gray-400);
+  border-radius: 24px;
+  height: 40px;
+  padding: 8px 16px;
+  margin-bottom: 94px;
+  
+}
+
+.stacks  span {
+  color: var(--gray-200);
+  font-family: "Maven Pro", sans-serif;
+}
+
+
+#projects{
+  background-color: #16181D;
+ padding-bottom: 100px;
+}
+
+.projects-header{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  p{
+    color: var(--red);
+    font: var(--subtitle);
+  }
+
+  h2{
+    color: var(--gray-100);
+    font: var(--title-md);
+    margin-bottom: 56px;
+  }
+}
+
+
+
+.projects-cards  div{
+    background-color: var(--gray-400);
+    border-radius: 12px;
+    box-sizing: border-box;
+    padding: 12px;
+
+    img{
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    h3{
+      font: var(--title-sm);
+      color: var(--gray-100);
+      margin-bottom: 4px;
+    }
+
+    p{
+      font-family: "Maven pro";
+      color: var(--gray-100);
+      font-size: 14px;
+    }
+  }
+
+
+  #services{
+    background-color: #0D0E11;
+    padding-top: 88px;
+    padding-bottom: 120px;
+  }
+
+  .services-header{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  p{
+    color: var(--red);
+    font: var(--subtitle);
+  }
+
+  h2{
+    color: var(--gray-100);
+    font: var(--title-md);
+    margin-bottom: 56px;
+  }
+}
+
+
+
+.services-cards  div{
+    border: 2px solid var(--gray-500);
+    width: 280px;
+    border-radius: 12px;
+    box-sizing: border-box;
+    padding: 20px;
+
+    img{
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    h3{
+      font: var(--title-sm);
+      color: var(--gray-100);
+      margin-bottom: 4px;
+    }
+
+    p{
+      font-family: "Maven pro";
+      color: var(--gray-100);
+      font-size: 14px;
+    }
+  }
+
+
+ /* ========== CONTACT ========== */
+#contact{
+  background-image: url(/assets/img/Background_Contacts.png);
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;           /* centraliza vertical */
+  padding: 0 16px;
+  color: var(--gray-100);
+}
+
+#contact > .contact-head{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+#contact .contact-head span{
+  color: var(--red);
+  font: var(--subtitle);
+}
+
+#contact .contact-head h3{
+  font: var(--title-md);
+}
+
+#contact .contact-head p{
+  font-family: "Maven Pro", sans-serif;
+  color: var(--gray-300);
+  max-width: 520px;
+}
+
+/* Lista de links */
+#contact .contact-list{
+  width: 100%;
+  max-width: 480px;                  /* largura dos cartões */
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+}
+
+/* Cada item como botão/cartão */
+#contact .contact-item a{
+  display: grid;
+  grid-template-columns: 24px 1fr 24px; /* ícone / texto / seta */
+  align-items: center;
+  gap: 12px;
+
+  background: var(--gray-400);
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 14px 16px;
+  text-decoration: none;
+  color: var(--gray-100);
+
+  transition: transform .12s ease, border-color .12s ease, background .12s ease;
+}
+
+#contact .contact-item a:hover{
+  transform: translateY(-2px);
+  border-color: var(--gray-500);
+  background: rgba(255,255,255,0.03);
+}
+
+/* Ícones à esquerda e seta à direita */
+#contact .contact-item .left-icon{
+  width: 24px; height: 24px;
+  display: inline-block;
+}
+
+#contact .contact-item .label{
+  font-family: "Maven Pro", sans-serif;
+  text-transform: capitalize;
+}
+
+#contact .contact-item .arrow{
+  width: 20px; height: 20px;
+  justify-self: end;
+  opacity: .8;
+}
